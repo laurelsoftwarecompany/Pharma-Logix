@@ -45,6 +45,11 @@ When a sale is completed, the system automatically subtracts from the total pool
 To run this project locally or in production, configure the following environment variables in a `.env` file within your backend directory:
 
 ```env
+PORT=5000
+MONGO_URL=mongodb://<username>:<password>@<host>:<port>/<database>
+JWT_SECRET=your_super_secure_long_random_secret_string
+NODE_ENV=production
+```
 
 #Insallation Setup
 Prerequisites

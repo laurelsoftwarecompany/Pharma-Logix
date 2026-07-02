@@ -45,7 +45,64 @@ When a sale is completed, the system automatically subtracts from the total pool
 To run this project locally or in production, configure the following environment variables in a `.env` file within your backend directory:
 
 ```env
-PORT=5000
-MONGO_URL=mongodb://<username>:<password>@<host>:<port>/<database>
-JWT_SECRET=your_super_secure_long_random_secret_string
-NODE_ENV=production
+
+#Insallation Setup
+Prerequisites
+Node.js (v18+ recommended)
+
+MongoDB instance (Local or via Cloud Provider like Railway)
+
+1. Clone the Repository
+
+git clone [https://github.com/your-company/pharmalogix-pro.git](https://github.com/your-company/pharmalogix-pro.git)
+cd pharmalogix-pro
+
+2. Backend Setup
+
+cd backend
+npm install
+
+# To build and run TypeScript in production compilation
+
+npm run build
+npm start
+
+3. Frontend Setup
+
+cd ../frontend
+npm install
+npm run build
+
+# To preview the production bundle locally
+
+npm run preview
+
+🧪 API Architecture Overview
+
+Authentication Endpoints
+
+POST /api/auth/register - Registers a new system operator (Gated Admin restriction).
+
+POST /api/auth/login - Authenticates user credentials and returns a secure sign-on token.
+
+Batch & Inventory Endpoints
+
+POST /api/batches - Secure endpoint to register incoming drug batches and sync core storage metrics.
+
+GET /api/batches - Fetches active drug batches categorized by batch sequences.
+
+Sales & Ledger Endpoints
+
+POST /api/sales/process - Executes transactions, processes unit pool calculations, updates stock levels, and appends a ledger log.
+
+GET /api/sales/ledger - Fetches the full financial auditing spreadsheet.
+
+GET /api/sales/analytics - Computes total organizational metrics, valuation models, and supplier performance index indicators.
+
+🛡 System Architecture & Resilience
+
+Strict Type Definitions: Written comprehensively in TypeScript to guarantee build-time safety and eliminate type-casting side-effects on critical financial calculations.
+
+Fail-Safe Historical Logging: The ledger processing architecture runs on isolated try/catch sub-blocks, ensuring that a history log operational warning never interrupts or rolls back an active customer checkout execution.
+
+Developed for internal deployment and performance scalability. Unauthorized redistribution or system modification is strictly governed by company compliance frameworks.

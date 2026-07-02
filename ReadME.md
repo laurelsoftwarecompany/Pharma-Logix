@@ -59,7 +59,7 @@ MongoDB instance (Local or via Cloud Provider like Railway)
 
 1. Clone the Repository
 
-git clone [https://github.com/your-company/pharmalogix-pro.git](https://github.com/your-company/pharmalogix-pro.git)
+git clone [https://github.com/laurelsoftwarecompany/Pharma-Logix.git](https://github.com/laurelsoftwarecompany/Pharma-Logix-pro.git)
 cd pharmalogix-pro
 
 2. Backend Setup

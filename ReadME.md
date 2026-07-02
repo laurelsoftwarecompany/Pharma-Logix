@@ -51,7 +51,7 @@ JWT_SECRET=your_super_secure_long_random_secret_string
 NODE_ENV=production
 ```
 
-#Insallation Setup
+# Insallation Setup
 Prerequisites
 Node.js (v18+ recommended)
 
